@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Noto Sans SC', sans-serif;
+  background-color: #f8f6f0;
+  color: #333333;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.fade-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.slide-left-enter {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.slide-left-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.contract-preview {
+  font-family: 'Noto Serif SC', serif;
+  line-height: 1.8;
+}
+
+.contract-preview h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.contract-preview h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.contract-preview p {
+  margin-bottom: 0.5rem;
+  text-indent: 2em;
+}
+
+.a4-paper {
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@media print {
+  .a4-paper {
+    box-shadow: none;
+    padding: 0;
+  }
+  
+  .no-print {
+    display: none !important;
+  }
+}
